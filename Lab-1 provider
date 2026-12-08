@@ -1,0 +1,17 @@
+terraform {
+  required_providers {
+    azurerm = {
+      source  = "hashicorp/azurerm"
+      version = "5.16.0"
+    }
+  }
+}
+
+provider "azurerm" {
+  features {}
+
+  subscription_id = "d8a7cb23-5eb1-"
+  tenant_id       = "3be5eca4-fe5b-49af-b6b1-67cfa67f6418"
+  client_id       = "cf70a88b-a589-4de2-9581-87066ecb1905"
+  client_secret   = "~yk8Q~ts1RNZEqng"
+}
